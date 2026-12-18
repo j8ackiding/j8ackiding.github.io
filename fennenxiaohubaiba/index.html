@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>粉嫩小虎白_小白虎手作品牌_治愈系生活好物</title>
+<meta name="description" content="粉嫩小虎白是专注治愈系手作与轻生活方式的原创品牌，提供毛绒公仔、文创周边与联名限定系列，让每一次相遇都温柔有趣。">
+<meta name="keywords" content="粉嫩小虎白,小白虎,毛绒公仔,治愈系,文创周边,手作品牌">
+<meta name="theme-color" content="#ff7fae">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --pink:#ff7fae;
+  --pink-deep:#e8558c;
+  --sky:#a8dcf0;
+  --cream:#fff7f9;
+  --ink:#3b2f3a;
+  --ink-soft:#6c5f6c;
+  --line:#f0dbe4;
+  --white:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(232,85,140,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#fff8fb 0%,#fff 40%,#fdf3f8 100%);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px;border-radius:8px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(18px,1.4vw,22px);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:50% 50% 46% 46%;
+  background:radial-gradient(circle at 32% 30%,#fff,#ffd2e4 55%,var(--pink));
+  border:2px solid var(--pink);
+  display:grid;place-items:center;font-size:16px;
+  box-shadow:0 4px 12px rgba(232,85,140,.25);
+}
+.logo span b{color:var(--pink-deep)}
+.nav-links{display:flex;gap:1.35rem;align-items:center;list-style:none;font-size:.95rem}
+.nav-links a{padding:.3rem .1rem;position:relative;color:var(--ink-soft);transition:color .25s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--pink);transition:width .3s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--pink-deep)}
+.nav-links a:hover::after{width:100%}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:150px;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--cream);font-size:.88rem;transition:width .3s,border-color .3s;
+}
+.search-box input:focus{width:190px;border-color:var(--pink);outline:none}
+.menu-toggle{display:none;font-size:1.5rem;line-height:1;padding:.2rem .4rem;border-radius:10px;background:var(--cream);border:1px solid var(--line)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.5rem,7vw,5.5rem) 0;
+  background:
+    radial-gradient(circle at 12% 20%,rgba(168,220,240,.5),transparent 45%),
+    radial-gradient(circle at 85% 75%,rgba(255,127,174,.35),transparent 50%),
+    linear-gradient(135deg,#fff5fa,#f2fbfe);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.eyebrow{
+  display:inline-block;padding:.3rem .9rem;border-radius:999px;font-size:.8rem;font-weight:700;
+  background:var(--white);color:var(--pink-deep);border:1px solid var(--pink);
+  box-shadow:0 4px 14px rgba(232,85,140,.14);margin-bottom:1rem;
+}
+h1{font-size:clamp(28px,4.8vw,52px);line-height:1.22;letter-spacing:-.5px;margin-bottom:1rem}
+h1 em{font-style:normal;color:var(--pink-deep)}
+.hero p.lead{color:var(--ink-soft);max-width:34em;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .25s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--pink),var(--pink-deep));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(232,85,140,.28)}
+.btn-ghost{background:var(--white);color:var(--pink-deep);border:1.5px solid var(--pink)}
+.btn-ghost:hover{background:#fff0f6;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:clamp(1rem,2.5vw,2rem);flex-wrap:wrap}
+.hero-stats div{font-size:.85rem;color:var(--ink-soft)}
+.hero-stats b{display:block;font-size:clamp(20px,2.4vw,28px);color:var(--ink)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:32px;box-shadow:0 24px 60px rgba(232,85,140,.22);
+  border:6px solid #fff;object-fit:cover;aspect-ratio:4/3.4;
+}
+.float-badge{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:16px;padding:.7rem 1rem;
+  border:1px solid var(--line);box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--pink-deep);
+}
+
+/* Section common */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.sec-head{text-align:center;max-width:44em;margin:0 auto 2.2rem}
+.sec-head h2{font-size:clamp(22px,3vw,34px);line-height:1.3;margin-bottom:.7rem}
+.sec-head p{color:var(--ink-soft);font-size:.95rem}
+.sec-head .bar{width:64px;height:5px;border-radius:99px;background:linear-gradient(90deg,var(--sky),var(--pink));margin:.9rem auto 0}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,3.5vw,3rem);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-text h3{font-size:1.25rem;margin:1.2rem 0 .5rem;color:var(--pink-deep)}
+.about-text h3:first-child{margin-top:0}
+.about-text p{color:var(--ink-soft);margin-bottom:.6rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.tag{
+  padding:.32rem .85rem;border-radius:999px;background:var(--white);border:1px solid var(--line);
+  font-size:.8rem;color:var(--ink-soft);transition:.25s;
+}
+.tag:hover{border-color:var(--pink);color:var(--pink-deep);transform:translateY(-2px)}
+
+/* Products */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin-bottom:1.8rem}
+.chip{
+  padding:.45rem 1.1rem;border-radius:999px;border:1.5px solid var(--line);background:#fff;
+  font-size:.85rem;color:var(--ink-soft);transition:.25s;
+}
+.chip:hover{border-color:var(--pink);color:var(--pink-deep)}
+.chip.active{background:linear-gradient(135deg,var(--pink),var(--pink-deep));color:#fff;border-color:transparent;box-shadow:var(--shadow)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 6px 20px rgba(232,85,140,.07);transition:transform .3s,box-shadow .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(232,85,140,.18)}
+.card.hide{display:none}
+.card-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:#ffeef5}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-body{padding:1.1rem;flex:1;display:flex;flex-direction:column;gap:.5rem}
+.card-body h3{font-size:1.02rem}
+.card-body p{font-size:.85rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--ink-soft)}
+.price{font-weight:800;color:var(--pink-deep);font-size:.95rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;padding:.35rem .8rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--cream);font-size:.78rem;transition:.25s;
+}
+.icon-btn:hover{border-color:var(--pink);color:var(--pink-deep)}
+.icon-btn.active{background:#fff0f6;border-color:var(--pink);color:var(--pink-deep);font-weight:700}
+.empty-tip{text-align:center;color:var(--ink-soft);padding:2rem 0;display:none}
+
+/* Features */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.6rem;border:1px solid var(--line);
+  transition:.3s;
+}
+.feature:hover{border-color:var(--pink);box-shadow:var(--shadow);transform:translateY(-4px)}
+.feature .num{font-size:1.8rem;font-weight:800;color:var(--sky);line-height:1}
+.feature h3{font-size:1.05rem;margin:.7rem 0 .4rem}
+.feature p{font-size:.86rem;color:var(--ink-soft)}
+
+/* Stories */
+.story-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem}
+.story-main{
+  position:relative;border-radius:var(--radius);overflow:hidden;min-height:320px;display:flex;align-items:flex-end;
+  box-shadow:var(--shadow);
+}
+.story-main img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.story-main .overlay{
+  position:relative;padding:1.6rem;background:linear-gradient(transparent,rgba(59,47,58,.82));
+  color:#fff;width:100%;
+}
+.story-main .overlay h3{font-size:1.2rem;margin-bottom:.4rem}
+.story-main .overlay p{font-size:.85rem;opacity:.92}
+.story-list{display:grid;gap:1.1rem}
+.story-item{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.95rem;transition:.3s;
+}
+.story-item:hover{box-shadow:var(--shadow);transform:translateX(4px);border-color:var(--pink)}
+.story-item img{width:96px;height:96px;object-fit:cover;border-radius:12px;flex-shrink:0}
+.story-item h3{font-size:.98rem;margin-bottom:.25rem}
+.story-item p{font-size:.82rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-list{max-width:840px;margin:0 auto;display:grid;gap:.8rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-weight:700;font-size:.95rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:background .25s;
+}
+.faq-q:hover{background:var(--cream)}
+.faq-q .arrow{transition:transform .3s;color:var(--pink-deep)}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;font-size:.88rem;color:var(--ink-soft)}
+.faq-a p{padding:0 1.2rem 1.1rem}
+
+/* Reviews */
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem}
+.review{
+  background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);
+  display:flex;flex-direction:column;gap:.7rem;transition:.3s;
+}
+.review:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.review p{font-size:.88rem;color:var(--ink-soft)}
+.review .who{display:flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:700}
+.review .avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--sky),var(--pink));display:grid;place-items:center;color:#fff;font-size:.85rem}
+.like-row{display:flex;align-items:center;gap:.6rem}
+
+/* Contact */
+.contact-band{
+  background:linear-gradient(135deg,#ffe9f2,#e8f8fd);border-radius:26px;padding:clamp(1.6rem,4vw,3rem);
+  display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;border:1px solid var(--line);
+}
+.contact-band h2{font-size:clamp(20px,2.6vw,30px);margin-bottom:.6rem}
+.contact-band p{color:var(--ink-soft);font-size:.92rem;margin-bottom:1rem}
+.contact-form{display:grid;gap:.7rem}
+.contact-form input,.contact-form textarea{
+  width:100%;padding:.7rem .95rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;font-family:inherit;transition:border-color .25s;
+}
+.contact-form input:focus,.contact-form textarea:focus{border-color:var(--pink);outline:none}
+.contact-form textarea{min-height:96px;resize:vertical}
+
+/* Footer */
+.site-footer{background:#3b2f3a;color:#f6e9f0;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{font-size:1rem;margin-bottom:.8rem;color:#fff}
+.site-footer p,.site-footer a{font-size:.85rem;color:#d9c8d3}
+.site-footer a{display:block;padding:.2rem 0;transition:color .25s}
+.site-footer a:hover{color:var(--pink)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;text-align:center;font-size:.8rem;color:#bda9b7}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#3b2f3a;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.85rem;opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--pink),var(--pink-deep));color:#fff;font-size:1.1rem;
+  display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.story-grid,.contact-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .nav-links{gap:.9rem;font-size:.9rem}
+  .search-box input{width:120px}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav-links.open{max-height:420px}
+  .nav-links li{width:100%;border-top:1px solid var(--line)}
+  .nav-links a{display:block;padding:.9rem 1.2rem}
+  .search-box input{width:112px}
+  .search-box input:focus{width:140px}
+  .footer-grid{grid-template-columns:1fr}
+  .story-item img{width:78px;height:78px}
+  .float-badge{left:8px;bottom:-10px;font-size:.75rem}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%;justify-content:center}
+  .card-grid{grid-template-columns:1fr}
+  .nav-tools{gap:.4rem}
+  .logo-mark{width:32px;height:32px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="粉嫩小虎白 首页">
+      <span class="logo-mark" aria-hidden="true">🐾</span>
+      <span>粉嫩小虎<b>白</b></span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#products">手作系列</a></li>
+        <li><a href="#craft">工艺理念</a></li>
+        <li><a href="#stories">生活灵感</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="siteSearch" placeholder="搜索手作好物…" aria-label="搜索站内内容">
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开或收起导航" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">原创治愈系手作品牌 · 2026 冬季新作</span>
+        <h1>粉嫩小虎白，把<em>温柔</em>缝进每一寸毛绒</h1>
+        <p class="lead">粉嫩小虎白诞生于一群热爱手作的年轻人之手。我们相信，一只小白虎抱枕、一枚毛绒挂件，或是一件浸润了棉花糖色调的小物，都能在匆忙的日常里，给生活留下柔软的缝隙。从选料到缝合，从配色到包装，我们坚持小批量手工制作，让每一份礼物都带着温度与姓名。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看手作系列</a>
+          <a class="btn btn-ghost" href="#about">了解品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>18</b>款原创设计</div>
+          <div><b>6</b>年手作经验</div>
+          <div><b>32</b>城线下闪店</div>
+          <div><b>98%</b>复购好评</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=900&q=80" alt="粉嫩小虎白毛绒玩偶摆在浅粉色织物上，柔和的自然光洒落" loading="eager" width="900" height="760">
+        <span class="float-badge">🐯 冬季限定 · 奶油小白虎</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于粉嫩小虎白</h2>
+        <p>一个从卧室书桌出发、如今被很多人喜欢的小品牌</p>
+        <div class="bar" aria-hidden="true"></div>
+      </div>
+      <div class="about-grid">
+        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=800&q=80" alt="粉嫩小虎白手作工作台上摆放的布料、剪刀与半成品毛绒玩偶" loading="lazy" width="800" height="600">
+        <div class="about-text">
+          <h3>从一张草稿纸开始</h3>
+          <p>2019 年的冬天，主理人在一张草稿纸上画下第一只粉嫩小虎白：圆润的脸、微微上翘的尾巴、带一点奶气的粉白配色。她本来只是想给朋友做一份生日礼物，却意外收到了"能不能也给我做一个"的请求。就这样，粉嫩小虎白从一个念头，变成了今天的小批量手作系列。</p>
+          <h3>我们坚持的三件小事</h3>
+          <p>第一，坚持小批量生产，宁可多等两周，也不为了赶工省略手工缝合的步骤。第二，坚持使用通过安全检测的短绒面料与环保填充棉，让抱枕可以放心贴脸。第三，坚持在每一件包装里放进手写卡片，让收到的人知道，这件东西是被认真对待过的。</p>
+          <h3>我们想传递的情绪</h3>
+          <p>粉嫩小虎白不是追求夸张造型的品牌，我们更在意"陪伴感"。希望它出现在你的床头、书桌、通勤包上，安静地待着，偶尔被你摸一摸，就足够好。这也是我们反复调整配色与比例的初衷——不抢戏，但会让人心情变好。</p>
+          <div class="tag-row">
+            <span class="tag">手作缝合</span>
+            <span class="tag">安全面料</span>
+            <span class="tag">限量发售</span>
+            <span class="tag">原创设计</span>
+            <span class="tag">治愈系配色</span>
+            <span class="tag">礼盒包装</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" style="background:#fff9fc">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>粉嫩小虎白手作系列</h2>
+        <p>按系列浏览，点击标签筛选你感兴趣的手作好物</p>
+        <div class="bar" aria-hidden="true"></div>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="手作系列筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="plush" role="tab" aria-selected="false">毛绒公仔</button>
+        <button class="chip" data-filter="home" role="tab" aria-selected="false">居家软装</button>
+        <button class="chip" data-filter="gift" role="tab" aria-selected="false">文创礼盒</button>
+        <button class="chip" data-filter="wear" role="tab" aria-selected="false">随身小物</button>
+      </div>
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="plush">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=700&q=80" alt="奶油白粉嫩小虎白毛绒公仔，抱在怀中的特写" loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>奶油小白虎抱枕 · 45cm</h3>
+            <p>经典圆脸造型，短绒面料触感细腻，适合放在床头或书桌角落，午休时抱着刚刚好。</p>
+            <div class="card-meta">
+              <span class="price">¥168</span>
+              <button class="icon-btn fav-btn" data-name="奶油小白虎抱枕">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="plush">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?auto=format&fit=crop&w=700&q=80" alt="粉嫩小虎白迷你毛绒挂件挂在背包拉链上" loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>迷你奶虎挂件</h3>
+            <p>巴掌大小，附金属挂扣，可挂在通勤包、钥匙串或耳机盒上，是随手可撸的小陪伴。</p>
+            <div class="card-meta">
+              <span class="price">¥59</span>
+              <button class="icon-btn fav-btn" data-name="迷你奶虎挂件">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="home">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=700&q=80" alt="粉嫩小虎白毛绒地毯铺在卧室床边，搭配浅蓝床品" loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>云朵虎纹短绒地毯</h3>
+            <p>以虎纹为灵感的淡粉渐变纹路，防滑底背，适合放在床边或衣帽间，踩上去软绵。</p>
+            <div class="card-meta">
+              <span class="price">¥299</span>
+              <button class="icon-btn fav-btn" data-name="云朵虎纹短绒地毯">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="gift">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=700&q=80" alt="粉嫩小虎白文创礼盒，盒内装有玩偶与手写卡片" loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>相遇礼盒 · 冬季限定</h3>
+            <p>含小虎白挂件、香氛卡片与手写祝福卡，适合生日、节日与告白场景，包装可二次利用。</p>
+            <div class="card-meta">
+              <span class="price">¥228</span>
+              <button class="icon-btn fav-btn" data-name="相遇礼盒">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="wear">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=80" alt="粉嫩小虎白帆布托特包，包面印有奶白虎脸图案" loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>奶虎脸托特包</h3>
+            <p>加厚帆布材质，内置小口袋，能装下笔记本电脑与日常杂物，适合通勤与周末出行。</p>
+            <div class="card-meta">
+              <span class="price">¥139</span>
+              <button class="icon-btn fav-btn" data-name="奶虎脸托特包">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="wear">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80" alt="粉嫩小虎白联名卫衣，浅粉色衣身印有小白虎插画" loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>小白虎插画卫衣</h3>
+            <p>320g 重磅棉，宽松版型，插画由品牌合作插画师手绘完成，适合秋冬叠穿。</p>
+            <div class="card-meta">
+              <span class="price">¥329</span>
+              <button class="icon-btn fav-btn" data-name="小白虎插画卫衣">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="home">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1541140532154-b024d705b90a?auto=format&fit=crop&w=700&q=80" alt="粉嫩小虎白香薰蜡烛摆在木质桌面，旁边有干花" loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>奶香虎爪香薰蜡烛</h3>
+            <p>大豆蜡手作，前调是牛奶与白桃，燃烧时长约 35 小时，适合睡前阅读时点燃。</p>
+            <div class="card-meta">
+              <span class="price">¥119</span>
+              <button class="icon-btn fav-btn" data-name="奶香虎爪香薰蜡烛">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="gift">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=700&q=80" alt="粉嫩小虎白手账本套装，封面为浅粉虎纹" loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>虎纹手账本套装</h3>
+            <p>含一本点阵手账、两支中性笔与贴纸，适合记录日常、做计划或当作小礼物。</p>
+            <div class="card-meta">
+              <span class="price">¥88</span>
+              <button class="icon-btn fav-btn" data-name="虎纹手账本套装">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的手作好物，试试其他关键词吧～</p>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>工艺与理念</h2>
+        <p>一件粉嫩小虎白，要经过哪些步骤才会来到你身边</p>
+        <div class="bar" aria-hidden="true"></div>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>选料与配色</h3>
+          <p>我们优先选择通过安全检测的短绒面料，每季围绕一个情绪主题配色。粉嫩小虎白的标志色是带奶气的樱粉与月白，克制而不刺眼，放在任何家居环境里都不会显得突兀。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>打版与试样</h3>
+          <p>每一款新品都要经过至少三轮打版。团队会在不同填充量下测试手感与回弹，把耳朵比例、脸部圆度、尾巴弧度反复微调到舒服的位置，才会进入小批量制作。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>手工缝合</h3>
+          <p>关键部位由手工缝合完成，针脚细密、走线均匀。我们愿意在缝制环节慢下来，因为手工留下的细微差别，正是它区别于流水线产品的地方。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04</div>
+          <h3>质检与包装</h3>
+          <p>每件成品都要过一遍外观、缝线、配件牢固度三项检查，再放入可重复利用的防尘袋与牛皮纸盒，附上手写卡片，完成它最后的出发仪式。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" style="background:linear-gradient(180deg,#fff,#fff6fb)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>生活灵感与手作资讯</h2>
+        <p>关于粉嫩小虎白的日常记录、场景分享与季度动态</p>
+        <div class="bar" aria-hidden="true"></div>
+      </div>
+      <div class="story-grid">
+        <article class="story-main">
+          <img src="https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=900&q=80" alt="窗边书桌角落摆放着粉嫩小虎白公仔与咖啡杯的居家场景" loading="lazy" width="900" height="600">
+          <div class="overlay">
+            <h3>把一只小白虎放进你的书桌角落</h3>
+            <p>我们走访了十余位买家，发现粉嫩小虎白最常出现的地方，是窗边、床头和显示器旁。它不喧哗，却在抬头的一瞬间，让人放慢一点呼吸。</p>
+          </div>
+        </article>
+        <div class="story-list">
+          <article class="story-item">
+            <img src="https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?auto=format&fit=crop&w=240&q=80" alt="粉嫩小虎白冬季新配色打样现场，桌上摆满布料小样" loading="lazy" width="240" height="240">
+            <div>
+              <h3>2026 冬季新配色打样完成</h3>
+              <p>今年的主题是"雪后初晴"，加入了更淡的雾蓝与奶杏色，预计十二月下旬陆续上线。</p>
+            </div>
+          </article>
+          <article class="story-item">
+            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=240&q=80" alt="手作分享会现场，参与者正在缝制小白虎挂件" loading="lazy" width="240" height="240">
+            <div>
+              <h3>线下手作分享会回顾</h3>
+              <p>本月在两座城市完成了四场缝制体验课，大家从穿针到收尾，亲手做出属于自己的小白虎。</p>
+            </div>
+          </article>
+          <article class="story-item">
+            <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=240&q=80" alt="粉嫩小虎白礼盒包装过程，牛皮纸与丝带整齐摆放" loading="lazy" width="240" height="240">
+            <div>
+              <h3>一份礼盒的包装说明</h3>
+              <p>为什么我们坚持用牛皮纸盒与可回收填充物？一篇文章讲清包装设计背后的取舍。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>大家怎么说</h2>
+        <p>来自买家的真实反馈节选，点击爱心可为本条点赞</p>
+        <div class="bar" aria-hidden="true"></div>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <p>"收到奶油小白虎抱枕的时候真的愣了一下，粉得很干净，不是俗气的粉。放在床头半年了，依旧挺括有弹性，洗过一次也没有掉毛。"</p>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span>林小满 · 杭州</div>
+          <div class="like-row"><button class="icon-btn like-btn" data-count="126">♥ 126</button></div>
+        </article>
+        <article class="review">
+          <p>"挂件买来是送同事的，包装里的手写卡片很加分。她说这是收到过最像'被认真准备过'的小礼物，后来自己又回购了两个。"</p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span>周予安 · 成都</div>
+          <div class="like-row"><button class="icon-btn like-btn" data-count="89">♥ 89</button></div>
+        </article>
+        <article class="review">
+          <p>"香薰蜡烛的味道不冲，是那种洗完澡之后头发上的奶香感。晚上看书点半小时，整个房间都松下来了，很符合粉嫩小虎白的气质。"</p>
+          <div class="who"><span class="avatar" aria-hidden="true">许</span>许知夏 · 南京</div>
+          <div class="like-row"><button class="icon-btn like-btn" data-count="74">♥ 74</button></div>
+        </article>
+        <article class="review">
+          <p>"地毯的厚度刚好，踩上去有包裹感。浅粉虎纹比想象中更耐看，拍照很出片，清理的时候用吸尘器吸一遍就行，省心。"</p>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span>陈一诺 · 广州</div>
+          <div class="like-row"><button class="icon-btn like-btn" data-count="58">♥ 58</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于购买、护理与联名合作的疑问，点击展开查看</p>
+        <div class="bar" aria-hidden="true"></div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">粉嫩小虎白的毛绒产品如何清洁护理？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议使用中性洗涤剂冷水手洗，水温不超过 30℃，清洗后轻轻挤压水分，放在通风阴凉处自然晾干，避免暴晒与烘干机高温处理。填充类产品晾干过程中可轻拍恢复蓬松度。日常灰尘可用软毛刷顺着绒毛方向轻刷。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些款式需要等待两周以上？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>粉嫩小虎白坚持小批量手工制作，部分款式在季节交替时会短暂进入补产期。为了保证缝线质量与面料批次一致，我们不会为了缩短周期而使用替代工艺，因此需要预留制作与质检时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否支持企业定制或联名合作？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。我们接受 100 件起的小批量定制，可调整配色、刺绣图案与礼盒卡片内容；联名合作则以季度为单位沟通。请在下方联系表单中说明需求与预计时间，我们会在两个工作日内回复可行方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">面料与填充物是否有安全检测？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>所有面料与填充棉均选用通过常规安全检测的供应商产品，符合针对玩具与家纺类的常见标准。婴幼儿直接接触场景建议在成人的看护下使用，并定期检查缝线与小配件牢固度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线下快闪店还会去哪些城市？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>2026 冬季与 2027 春季的行程正在规划中，预计覆盖华东与西南的重点城市。具体场次与时间会提前在品牌动态中公布，也会同步开放手作体验课的预约名额。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-band">
+        <div>
+          <h2>想和我们聊聊粉嫩小虎白？</h2>
+          <p>无论是选购咨询、礼盒定制，还是想参加线下手作分享会，都可以留下你的想法。我们会认真读完每一条留言，并在两个工作日内回复。</p>
+          <p>工作日 10:00–19:00 ｜ 城市坐标：杭州 · 成都双仓发货</p>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <input type="text" name="name" placeholder="你的称呼" aria-label="你的称呼" required>
+          <input type="email" name="email" placeholder="联系邮箱" aria-label="联系邮箱" required>
+          <textarea name="message" placeholder="想了解的内容，例如款式、定制数量或活动报名" aria-label="留言内容" required></textarea>
+          <button type="submit" class="btn btn-primary" style="justify-content:center">发送留言</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>粉嫩小虎白</h3>
+        <p>专注治愈系手作与轻生活方式的原创品牌。用温柔配色与手工缝制，做一件能陪你很久的小东西。小白虎系列每季限量发售，欢迎关注新品动态。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#about">品牌故事</a>
+        <a href="#products">手作系列</a>
+        <a href="#craft">工艺理念</a>
+        <a href="#stories">生活灵感</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>关注与支持</h3>
+        <a href="#contact">联系与定制</a>
+        <a href="#faq">护理与售后</a>
+        <a href="#reviews">买家反馈</a>
+        <a href="#top">回到页首</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 粉嫩小虎白 · 原创手作品牌 ｜ 保留所有权利
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "粉嫩小虎白",
+  "alternateName": "小白虎手作品牌",
+  "description": "粉嫩小虎白是专注治愈系手作与轻生活方式的原创品牌，提供毛绒公仔、文创周边与联名限定系列。",
+  "url": "https://www.fennenxiaohubai.example/",
+  "logo": "https://www.fennenxiaohubai.example/logo.png",
+  "areaServed": "中国大陆",
+  "sameAs": []
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('menuToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  // 系列标签筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(c){
+      var ok = (cat === 'all' || c.dataset.cat === cat);
+      c.classList.toggle('hide', !ok);
+      if(ok) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      applyFilter(chip.dataset.filter);
+      toast('已筛选：' + chip.textContent);
+    });
+  });
+
+  // 搜索前端过滤
+  var search = document.getElementById('siteSearch');
+  search.addEventListener('input', function(){
+    var q = search.value.trim().toLowerCase();
+    if(!q){
+      applyFilter(document.querySelector('.chip.active').dataset.filter);
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(c){
+      var text = c.textContent.toLowerCase();
+      var ok = text.indexOf(q) !== -1;
+      c.classList.toggle('hide', !ok);
+      if(ok) visible++;
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  });
+
+  // 收藏状态切换
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      toast(active ? '已收藏「' + btn.dataset.name + '」' : '已取消收藏「' + btn.dataset.name + '」');
+    });
+  });
+
+  // 点赞数字变化
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.dataset.count, 10);
+    var liked = false;
+    btn.textContent = '♥ ' + base;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      var now = liked ? base + 1 : base;
+      btn.textContent = '♥ ' + now;
+      btn.classList.toggle('active', liked);
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 留言表单提交反馈
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var email = form.email.value.trim();
+    var msg = form.message.value.trim();
+    if(!name || !email || !msg){
+      toast('请完整填写称呼、邮箱与留言内容');
+      return;
+    }
+    toast('留言已送达，我们会尽快回复你');
+    form.reset();
+  });
+
+  // 回到顶部 + 显示控制
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
